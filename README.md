@@ -1,4 +1,4 @@
-# medimins_ai
+# AroCareX AI
 
 A new Flutter project.
 
